@@ -24,7 +24,7 @@ thanks to each sensor having a unique 64-bit serial code.
 Wiring
 DS18B20          RPi
 -------          ---
-VDD (red)        GND
+VDD (red)        3V
 GND (black)      GND
 DQ (yellow)      GPIO  -- 10k -- 3.3v
 ```
