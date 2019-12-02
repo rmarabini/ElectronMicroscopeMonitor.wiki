@@ -8,6 +8,8 @@ This sensor will measure the temperature at multiple points using DS18B20 sensor
 * 10k Ohm resister (a few cents of euro)
 * Jumper cables with Dupont connectors on the end (a few cents)
 
+We use the waterproof version because two of the probes measure the temperature of the IN and OUT cooling water
+
 ## Software Required
 
 * No extra Software required
