@@ -44,8 +44,8 @@ device to one of eight available addresses by connecting these two address selec
 float. 
 
 ## Programing
-[** Describe here how to access FLC100]
-[** add reference]
+   Install MCP342X module. See example at:
+https://github.com/kleebaum/bayeosraspberrypi/blob/master/bayeosraspberrypi/mcp3424_demo.py
 
 Script that access the sensors: [xxxx](https://github.com/rmarabini/ElectronMicroscopeMonitor/yyyy.py)
 
