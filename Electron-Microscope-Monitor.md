@@ -3,7 +3,7 @@ This project will create a monitor system for an electron microscope
 It will meassure:
 
 * [Temperature](Temperature)
-* [Magnetic Field] (Magnetic Field)
+* [Magnetic Field](Magnetic Field)
 * Vibrations
 
 ## General Design
