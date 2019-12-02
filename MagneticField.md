@@ -1,4 +1,4 @@
-# MAgnetic Field Sensor
+# Magnetic Field Sensor
 
 This sensor will measure the MAgenetic changes using 3 orthogonal magnetic [FCL100](https://stefan-mayer.com/images/datasheets/Data-sheet_FLC-100.pdf) sensor
 
