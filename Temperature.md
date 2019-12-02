@@ -35,3 +35,7 @@ Each time you connect a sensor a file should appear at /sys/bus/w1/devices, open
 ## Programing
 
 Check the file [env_log_influxdb.py](https://github.com/rmarabini/ElectronMicroscopeMonitor/blob/master/rpiWebServer/env_log_influxdb.py)
+
+## References
+
+* Script that access the sensors:  http://www.reuk.co.uk/wordpress/raspberry-pi/ds18b20-temperature-sensor-with-raspberry-pi/
