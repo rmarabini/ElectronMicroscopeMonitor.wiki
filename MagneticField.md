@@ -36,13 +36,7 @@ OUT+ (green)    MCP3424-CHX+
 ```
 ## MCP3424
 
-The on-board 2.048V reference voltage enables an
-input range of ± 2.048V differentially (full-scale
-range = 4.096V/PGA).
-
-The devices operate from a single 2.7V to 5.5V power
-supply and have a two-wire I2C compatible serial interface for a standard (100 kHz), fast (400 kHz), or
-high-speed (3.4 MHz) mode.
+The MCP3424 is a four channel low-noise, high accuracy delta-sigma A/D converter with differential inputs and up to 18 bits of resolution. The on-board precision 2.048V reference voltage enables an input range of ±2.048V differentially. The device uses a two-wire I2C™ compatible serial interface and operates from a single power supply ranging from 2.7V to 5.5V.
 
 The I2C address bits for the MCP3423 and MCP3424
 are selected by using two external I2C address selection pins (Adr0 and Adr1). The user can configure the
