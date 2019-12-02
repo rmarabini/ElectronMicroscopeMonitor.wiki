@@ -34,6 +34,12 @@ OUT- (blue)      MCP3424-CHX-
 OUT+ (green)    MCP3424-CHX+
 
 ```
+
+The output voltage changes  1 V each 50 µT with a  min/max. ±2,5 V.
+Therefore 16854 nT -> 0.33708 Volt. In Spain the earth magnetic field is about 44000 nT (see https://www.ign.es/web/ign/portal/gmt-magneto-san-pablo) 
+
+
+
 ## MCP3424
 
 The MCP3424 is a four channel low-noise, high accuracy delta-sigma A/D converter with differential inputs and up to 18 bits of resolution. The on-board precision 2.048V reference voltage enables an input range of ±2.048V differentially. The device uses a two-wire I2C™ compatible serial interface and operates from a single power supply ranging from 2.7V to 5.5V.
