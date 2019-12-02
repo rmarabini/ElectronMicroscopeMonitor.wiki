@@ -26,3 +26,5 @@ The common hardware is:
 * InfluxDBClient python3 module
 
 
+## Schematics
+The design of electronics hardware has been made with [Fritzing](https://fritzing.org/home/) and it is avaialble in the [Directory](https://github.com/rmarabini/ElectronMicroscopeMonitor/tree/master/Fritz)
