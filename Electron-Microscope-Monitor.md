@@ -20,7 +20,7 @@ Software and Hardware required are listed for each probe.
 * microSD card (8 euros). Use a class 10 card -or better-.
 * 5 volt, 3 amp  adapter (8 euros). Use a good adapter, do not use the cheap ones that came with most phones.
 
-The common hardware is:
+The common Software is:
 
 * python 3
 * InfluxDBClient python3 module
