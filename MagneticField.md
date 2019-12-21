@@ -10,7 +10,9 @@ This sensor will measure the MAgenetic changes using 3 orthogonal magnetic [FCL1
 
 ## Software Required
 
-* To be determined
+ * bayeosgatewayclient: Python package to read the MCP3424 sensor data using Raspberry Pi GPIO pins.
+ 
+
 
 ## The FCL100 Sensor
 The magnetic field sensor FLC 100 is a miniature fluxgate magnetometer with high
