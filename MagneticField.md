@@ -10,8 +10,11 @@ This sensor will measure the MAgenetic changes using 3 orthogonal magnetic [FCL1
 
 ## Software Required
 
- * bayeosgatewayclient: Python package to read the MCP3424 sensor data using Raspberry Pi GPIO pins.
- 
+ * bayeosgatewayclient: Python package to read the MCP3424 sensor data using Raspberry Pi GPIO pins. (https://github.com/kleebaum/bayeosraspberrypi)
+ * apt-get install python-smbus
+ * apt-get install python-scipy
+ * apt-get install i2c-tools
+ * apt-get install libi2c-dev
 
 
 ## The FCL100 Sensor
