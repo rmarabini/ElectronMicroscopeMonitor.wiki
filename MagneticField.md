@@ -51,7 +51,16 @@ input range is ± 2.048V differentially (full-scale range = 4.096V/PGA).2.048V  
 The I2C address bits for the MCP3423 and MCP3424
 are selected by using two external I2C address selection pins (Adr0 and Adr1). The user can configure the
 device to one of eight available addresses by connecting these two address selection pins to VDD, VSS or
-float. I2C selecction: https://www.abelectronics.co.uk/docs/pdf/datasheet-adcpiv2.pdf
+float. 
+
+I2C selecction (https://wiki.dfrobot.com/MCP3424_18-Bit_ADC-4_Channel_with_Programmable_Gain_Amplifier__SKU_DFR0316_):
+
+
+|   |   |   |   |   |
+|---|---|---|---|---|
+| a  | b  | c  |  d | e  |
+|   |   |   |   |   |
+|   |   |   |   |   |
 
 
 ## Programing
