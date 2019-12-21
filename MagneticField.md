@@ -72,8 +72,12 @@ I2C selecction (https://wiki.dfrobot.com/MCP3424_18-Bit_ADC-4_Channel_with_Progr
 | Float | High | 0x6F
 
 ## Programing
-   Install MCP342X module. See example at:
-https://github.com/kleebaum/bayeosraspberrypi/blob/master/bayeosraspberrypi/mcp3424_demo.py
+   
+Activate I2C bus: 
+  * add the following line to /etc/modules:  i2c-dev
+  * uncomment in /boot/config.txt dtparam=i2c_arm=on
+  * modprobe i2c-bcm2708
+  * modprobe i2c_dev
 
 Script that access the sensors: [xxxx](https://github.com/rmarabini/ElectronMicroscopeMonitor/yyyy.py)
 
