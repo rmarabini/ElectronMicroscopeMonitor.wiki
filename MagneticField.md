@@ -55,13 +55,16 @@ float.
 
 I2C selecction (https://wiki.dfrobot.com/MCP3424_18-Bit_ADC-4_Channel_with_Programmable_Gain_Amplifier__SKU_DFR0316_):
 
-
-|   |   |   |   |   |
-|---|---|---|---|---|
-| a  | b  | c  |  d | e  |
-|   |   |   |   |   |
-|   |   |   |   |   |
-
+| Adr0 | Adr1 | I2C Address| 
+|---|---|---|
+| Low or Float | Low or Float | 0x68
+| Low | Float | 0x69
+| Low | High | 0x6A
+| Float | Low | 0x6B
+| High | Low | 0x6C
+| High | Float | 0x6D
+| High | High | 0x6E
+| Float | High | 0x6F
 
 ## Programing
    Install MCP342X module. See example at:
