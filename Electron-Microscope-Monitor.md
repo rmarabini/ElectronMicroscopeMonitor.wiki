@@ -27,4 +27,4 @@ The common Software is:
 
 
 ## Schematics
-The design of electronics hardware has been made with [Fritzing](https://fritzing.org/home/) and it is avaialble in the [Directory](https://github.com/rmarabini/ElectronMicroscopeMonitor/tree/master/Fritz)
+The design of electronics hardware has been made with [Fritzing](https://fritzing.org/home/) and it is available in the [Directory](https://github.com/rmarabini/ElectronMicroscopeMonitor/tree/master/Fritz)
