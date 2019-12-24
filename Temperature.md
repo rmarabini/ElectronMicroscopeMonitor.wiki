@@ -10,6 +10,15 @@ This sensor will measure the temperature at multiple points using DS18B20 sensor
 
 We use the waterproof version because two of the probes measure the temperature of the IN and OUT cooling water
 
+## Basic Features:
+
+ * Unique 1-Wire Interface Requires Only One Port Pin for Communication
+ * Each Device has a Unique 64-Bit Serial Code Stored in an On-Board ROM
+ * Requires No External Components
+ * Can Be Powered from Data Line; Power Supply Range is 3.0V to 5.5V
+ * Measures Temperatures from -55°C to +125°C (-67°F to +257°F)
+ * ±0.5°C Accuracy from -10°C to +85°C
+
 ## Software Required
 
 * No extra Software required
