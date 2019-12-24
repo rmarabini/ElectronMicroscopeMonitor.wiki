@@ -10,7 +10,7 @@ This sensor will measure the temperature at multiple points using DS18B20 sensor
 
 We use the waterproof version because two of the probes measure the temperature of the IN and OUT cooling water
 
-## Basic Features:
+## Basic Features (https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf):
 
  * Unique 1-Wire Interface Requires Only One Port Pin for Communication
  * Each Device has a Unique 64-Bit Serial Code Stored in an On-Board ROM
