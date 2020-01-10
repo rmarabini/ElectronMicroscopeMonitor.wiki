@@ -71,6 +71,13 @@ I2C selecction (https://wiki.dfrobot.com/MCP3424_18-Bit_ADC-4_Channel_with_Progr
 | High | High | 0x6E
 | Float | High | 0x6F
 
+### wiring
+| mcp3424 | rpi|
+| Vcc | 5 or 3 volt |
+| GND | GND  |
+| SLC (purple) |  | 
+| SDA (green) |  |
+
 ## Programing
    
 Activate I2C bus: 
