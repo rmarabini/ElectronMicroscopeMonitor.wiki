@@ -35,8 +35,10 @@ DS18B20          RPi
 -------          ---
 VDD (red)        3V
 GND (black)      GND
-DQ (yellow)      GPIO  -- 10k -- 3.3v
+DQ (yellow)      GPIO4  -- 10k -- 3.3v
 ```
+
+![wiring](https://www.raspberrypi.org/forums/viewtopic.php?t=240392)
 
 The w1-gpio-overlay defaults to using GPIO_4 for the data pin. 
 Each time you connect a sensor a file should appear at /sys/bus/w1/devices, open it and read the temperature, units are 1000xcelsius.
