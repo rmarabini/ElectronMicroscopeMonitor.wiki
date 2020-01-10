@@ -35,7 +35,7 @@ DS18B20          RPi
 -------          ---
 VDD (red)        3V
 GND (black)      GND
-DQ (yellow)      GPIO4  -- 10k -- 3.3v
+DQ (yellow, rey in figure)      GPIO4  -- 10k -- 3.3v
 ```
 
 ![wiring](http://www.reuk.co.uk/wordpress/wp-content/uploads/2013/06/raspberry-pi-ds18b20-connections.jpg)
