@@ -1,4 +1,4 @@
-# Temperature Sensor
+# Temperature Sensor for DS18B20
 
 This sensor will measure the temperature at multiple points using DS18B20 sensors
 
@@ -50,3 +50,39 @@ Script that access the sensors: [env_log_influxdb.py](https://github.com/rmarabi
 ## References
 
 * http://www.reuk.co.uk/wordpress/raspberry-pi/ds18b20-temperature-sensor-with-raspberry-pi/
+
+# Temperature sensor for max6675 (Sensor de Temperatura con Sonda tipo K)
+
+You'll need to pip install spidev
+
+You'll need to run raspi-config and reboot to enable SPI and expose devices /dev/spidev0.1 and /dev/spidev0.0
+
+As I use a 2b, this is the pinout I used
+
+http://pi4j.com/images/j8header-2b-large.png
+
+But for SPI the Pi 3 pinout is identical
+
+https://www.myelectronicslab.com/wp-con ... or-1-1.png
+
+Hook up as follows...
+
+* Max6675 pin 1 GND to Pi pin 6 GND
+* Max6675 pin 2 VCC to Pi Pin 1 3V DC Power
+* Max6675 pin 3 DO to Pi pin 21, MISO SPI (GPIO 13)
+* Max6675 pin 4 CS to Pi pin 24, CE0 SPI (GPIO 10) (note: for SPI device 0) *
+* Max6675 pin 5 CLK to Pi pin 23, SCLK SPI (GPIO 14)
+* DO = Data Out, MISO= Master In Slave Out
+* CS = Chip Select, must be hooked up correctly for the MAX6675 SPI device to send data onto the bus.
+* When connected incorrectly temperature will always return 0.
+* If you want to use the max6675 as SPI device 1 instead, hook pin 4 of the Max6675 up to pin 26, CE1 SPI, GPIO 11 <<<
+
+To read temperatures in Python I used the RPiSensors library at
+
+https://github.com/keiichishima/RPiSensors/
+
+which you can pull to your pi with
+
+git clone https://github.com/keiichishima/RPiSensors/
+
+There is example code in there to read temperatures, it is commented out inside the max6675.py module.
