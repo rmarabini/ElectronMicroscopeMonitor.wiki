@@ -4,7 +4,7 @@ This sensor will measure the MAgenetic changes using 3 orthogonal magnetic [FCL1
 
 ## Hardware required per Microscope
 
-* 3 x FCL100 sensors
+* 3 x FLC100 sensors
 * 1 x MCP 3424 analog digital converters
 
 
