@@ -1,7 +1,8 @@
 # Acelerometers
 
 ## Hardware
-  ADXL355Z mountied in an evaluation board as https://www.analog.com/media/en/technical-documentation/user-guides/EVAL-ADXL354-355-UG-1030.pdf
+
+  ADXL355Z mounted in an evaluation board as https://www.analog.com/media/en/technical-documentation/user-guides/EVAL-ADXL354-355-UG-1030.pdf
 
 ## Conection with rasberry
 
