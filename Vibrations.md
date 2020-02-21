@@ -22,3 +22,7 @@
 stby 3 to gnd
 
 See figure A3.1 (https://upcommons.upc.edu/bitstream/handle/2117/121564/memoria.pdf)
+
+## Software
+
+https://github.com/gpvidal/adxl355-python
