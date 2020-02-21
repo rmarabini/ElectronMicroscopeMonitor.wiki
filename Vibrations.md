@@ -5,5 +5,16 @@
 
 ## Conection with rasberry
 
-
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.rs-online.com%2Fdesignspark%2Finterfacing-hardware-with-the-raspberry-pi&psig=AOvVaw3B_HZnRMh8h-hu2NuBthQe&ust=1582405327080000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCKDcrrDF4-cCFQAAAAAdAAAAABAb)
+|*ADXL355 Pin Number* |	*ADXL Pin description* | *GPIO Pin*|
+|1|	Chip Select	|24|
+|2|	Master Out Slave In (MOSI)	|19|
+|3|	Master In Slave Out (MISO)	|21|
+|4|	Serial Clock (SCLK)	|23|
+|5|	Digital Ground	|25|
+|6|	Digital Power	|17|
+|7|	Interrupt 1	|Not Connected|
+|8|	Not Connected	|Not Connected|
+|9|	Interrupt 2	|Not Connected|
+|10|	Data Ready	|Not Connected|
+|11|	Digital Ground	|09|
+|12|	Digital Power	|01|
