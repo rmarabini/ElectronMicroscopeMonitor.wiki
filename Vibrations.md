@@ -19,6 +19,6 @@
 |P2-5|	Master In Slave Out (MISO)	|21|
 |P2-6|	Master Out Slave In (MOSI)	|19|
 
-stby YO gnd
+stby 3 to gnd
 
 See figure A3.1 (https://upcommons.upc.edu/bitstream/handle/2117/121564/memoria.pdf)
