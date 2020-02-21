@@ -24,5 +24,7 @@ The common Software is:
 
 * python 3
 * InfluxDBClient python3 module
+* infludb database
+* grfana (result visualization)
 
 
