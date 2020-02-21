@@ -4,7 +4,7 @@ It will meassure:
 
 * [Temperature](Temperature)
 * [Magnetic Field](MagneticField)
-* Vibrations
+* [Vibrations](Vibrations)
 
 ## General Design
 
