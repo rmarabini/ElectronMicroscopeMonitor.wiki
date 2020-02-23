@@ -77,7 +77,7 @@ I2C selecction (https://wiki.dfrobot.com/MCP3424_18-Bit_ADC-4_Channel_with_Progr
 |---|---|
 | Vcc | 5 or 3 volt |
 | GND | GND  |
-| SLC (purple) |  | 
+| SCL (purple) |  | 
 | SDA (green) |  |
 
 ## Programing
