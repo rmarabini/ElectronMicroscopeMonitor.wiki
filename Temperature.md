@@ -41,7 +41,7 @@ DQ (yellow, rey in figure)      GPIO4  -- 10k -- 3.3v
 ![wiring](http://www.reuk.co.uk/wordpress/wp-content/uploads/2013/06/raspberry-pi-ds18b20-connections.jpg)
 
 The w1-gpio-overlay defaults to using GPIO_4 for the data pin. 
-Each time you connect a sensor a file should appear at /sys/bus/w1/devices, open it and read the temperature, units are 1000xcelsius.
+Each time you connect a sensor a file should appear at /sys/bus/w1/devices, open it and read the temperature, units are 1000xcelsius. (https://pinout.xyz/pinout/1_wire)
 
 ## Programing
 
