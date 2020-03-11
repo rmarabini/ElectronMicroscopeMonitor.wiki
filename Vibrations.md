@@ -26,3 +26,9 @@ See figure A3.1 (https://upcommons.upc.edu/bitstream/handle/2117/121564/memoria.
 ## Software
 
 https://github.com/gpvidal/adxl355-python
+
+In order to use SPI on Raspberry Pi, the interface must be enabled. On the raspberry console:
+
+``` 
+$ raspi-config
+```
