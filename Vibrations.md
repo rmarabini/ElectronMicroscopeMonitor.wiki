@@ -34,3 +34,5 @@ In order to use SPI on Raspberry Pi, the interface must be enabled. On the raspb
 ``` 
 $ raspi-config
 ```
+
+teste on line http://onlinetonegenerator.com/
