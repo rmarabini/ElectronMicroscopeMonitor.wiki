@@ -36,3 +36,6 @@ $ raspi-config
 ```
 
 teste on line http://onlinetonegenerator.com/
+* record data for a minute with frec= 50
+* perform 1D  fourier transform
+* see plot
