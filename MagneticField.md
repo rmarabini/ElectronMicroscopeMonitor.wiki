@@ -49,6 +49,15 @@ Therefore 16854 nT -> 0.33708 Volt. In Spain the earth magnetic field is about 4
 
 The MCP3424 is a four channel low-noise, high accuracy delta-sigma A/D converter with differential inputs and up to 18 bits of resolution. The on-board precision 2.048V reference voltage enables an input range of ±2.048V differentially. The device uses a two-wire I2C™ compatible serial interface and operates from a single power supply ranging from 2.7V to 5.5V.
 
+Since  1mV is 50nT We have the following options:
+| LSB resolution (mV) | resolution (nT) | DataRate (SPS)| bits |
+|---|---|---|---|
+| 1 | 50 | 240 | 12 |
+| 0.25 | 12.3 | 60 | 14 |
+| 0.0625 | 3.1 | 15 | 16 |
+| 0.0156 | 1.56 | 3.75 | 18 |
+
+
 
 input range is ± 2.048V differentially (full-scale range = 4.096V/PGA).2.048V  is about 100 microTEslas so we do not need to apply a scale factor to the voltage (that is, do not apply gain). Use Programmable Data Rate Options: 3.75 SPS (18 bits, maximum resolution)
 
@@ -57,6 +66,7 @@ The I2C address bits for the MCP3423 and MCP3424
 are selected by using two external I2C address selection pins (Adr0 and Adr1). The user can configure the
 device to one of eight available addresses by connecting these two address selection pins to VDD, VSS or
 float. 
+
 
 I2C selecction (https://wiki.dfrobot.com/MCP3424_18-Bit_ADC-4_Channel_with_Programmable_Gain_Amplifier__SKU_DFR0316_):
 
