@@ -90,7 +90,20 @@ Activate I2C bus:
 
 Script that access the sensors: [xxxx](https://github.com/rmarabini/ElectronMicroscopeMonitor/yyyy.py)
 
+
+## basic test
+ * start grafana in local machine https://localhost:3000/login
+ * Connect to carson 
+ * cd /home/pi/temp_sensor/rpiWebServer
+ * check file sensitive_data.py and constants.py
+   * in particular HOST and dictSensors, MIC, RASPB
+ * If it works grafana will show new temp data if it does not
+   * stop crontab -> crontab -e
+   * Run local script and debug: python  magFieldEachSec.py
+
+
 ## References
 
 * https://stefan-mayer.com/images/datasheets/Data-sheet_FLC-100.pdf
 * http://ww1.microchip.com/downloads/en/devicedoc/22088b.pdf
+
