@@ -7,15 +7,15 @@ https://diyprojects.io/influxdb-tutorial-installation-ubuntu-16-04-lts/#.Xdm0Gll
 *  curl -sL https://repos.influxdata.com/influxdb.key | sudo apt-key add -
 *  source /etc/lsb-release
 *  echo "deb https://repos.influxdata.com/${DISTRIB_ID,,} ${DISTRIB_CODENAME} stable" | sudo tee /etc/apt/sources.list.d/influxdb.list
-*  2008 sudo apt-get install -y influxdb
-*  2009 sudo systemctl enable --now influxdb
-*  2010 sudo systemctl is-enabled influxdb
-*  2011 systemctl status influxdb
-*  2012 sudo apt-get install ufw
-*  2013 sudo ufw enable
-*  2014 sudo ufw allow 8086/tcp
-*  2015 sudo ufw allow ssh
-*  2016 sudo ufw status verbose
+*  sudo apt-get install -y influxdb
+*  sudo systemctl enable --now influxdb
+*  sudo systemctl is-enabled influxdb
+*  systemctl status influxdb
+*  sudo apt-get install ufw
+*  sudo ufw enable
+*  sudo ufw allow 8086/tcp
+*  sudo ufw allow ssh
+*  sudo ufw status verbose
 *  sudo vim /etc/influxdb/influxdb.conf 
 *  curl -XPOST "http://localhost:8086/query" --data-urlencode "q=CREATE USER raspberry WITH PASSWORD 'temperature' WITH ALL PRIVILEGES"
 
@@ -50,44 +50,44 @@ chmod 400 grafana.key
 
 Then edit  grafana.ini
 
-#################################### Server ####################################
-[server]
-# Protocol (http or https)
-protocol = https
+`#################################### Server ####################################`
+`[server]`
+`# Protocol (http or https)`
+`protocol = https`
 
-# The ip address to bind to, empty will bind to all interfaces
-http_addr = 0.0.0.0
+`# The ip address to bind to, empty will bind to all interfaces`
+`http_addr = 0.0.0.0`
 
-# The http port  to use
-http_port = 3000
+`# The http port  to use`
+`http_port = 3000`
 
-# The public facing domain name used to access grafana from a browser
-;domain = localhost
+`# The public facing domain name used to access grafana from a browser`
+`;domain = localhost`
 
-# Redirect to correct domain if host header does not match domain
-# Prevents DNS rebinding attacks
-;enforce_domain = false
+`# Redirect to correct domain if host header does not match domain`
+`# Prevents DNS rebinding attacks`
+`;enforce_domain = false`
 
-# The full public facing url
-;root_url = %(protocol)s://%(domain)s:%(http_port)s/
+`# The full public facing url`
+`;root_url = %(protocol)s://%(domain)s:%(http_port)s/`
 
-# Log web requests
-;router_logging = false
+`# Log web requests`
+`;router_logging = false`
 
-# the path relative working path
-;static_root_path = public
+`# the path relative working path`
+`;static_root_path = public`
 
-# enable gzip
-;enable_gzip = false
+`# enable gzip`
+`;enable_gzip = false`
 
-# https certs & key file
-cert_file = /etc/grafana/grafana.cer
-cert_key = /etc/grafana/grafana.key
+`# https certs & key file`
+`cert_file = /etc/grafana/grafana.cer`
+`cert_key = /etc/grafana/grafana.key`
 
- sudo /bin/systemctl daemon-reload
- sudo /bin/systemctl enable grafana-server
-### You can start grafana-server by executing
- sudo /bin/systemctl restart grafana-server
+ `sudo /bin/systemctl daemon-reload`
+ `sudo /bin/systemctl enable grafana-server`
+`### You can start grafana-server by executing`
+ `sudo /bin/systemctl restart grafana-server`
 
  Default username is admin and default password is admin. 
 When you log in for the first time you will be asked to 
