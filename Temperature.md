@@ -93,14 +93,14 @@ MAX6675
 
 ## Wiring  (use spi device 1)
 
-Max6675 pin 1 GND to Pi pin 6 GND
-Max6675 pin 2 VCC to Pi Pin 1 3V DC Power
-Max6675 pin 3 DO to Pi pin 21, MISO SPI (GPIO 13)
-Max6675 pin 4 CS to Pi pin 24, CE0 SPI (GPIO 10) (note: for SPI device 0) *
-Max6675 pin 5 CLK to Pi pin 23, SCLK SPI (GPIO 14)
+`Max6675 pin 1 GND to Pi pin 6 GND`
+`Max6675 pin 2 VCC to Pi Pin 1 3V DC Power`
+`Max6675 pin 3 DO to Pi pin 21, MISO SPI (GPIO 13)`
+`Max6675 pin 4 CS to Pi pin 24, CE0 SPI (GPIO 10) (note: for SPI device 0) *`
+`Max6675 pin 5 CLK to Pi pin 23, SCLK SPI (GPIO 14)`
 
-DO = Data Out, MISO= Master In Slave Out
-CS = Chip Select, must be hooked up correctly for the MAX6675 SPI device to send data onto the bus.
-When connected incorrectly temperature will always return 0.
+`DO = Data Out, MISO= Master In Slave Out`
+`CS = Chip Select, must be hooked up correctly for the MAX6675 SPI device to send data onto the bus.`
+`When connected incorrectly temperature will always return 0.`
 
 * If you want to use the max6675 as SPI device 1 instead, hook pin 4 of the Max6675 up to pin 26, CE1 SPI, GPIO 11
