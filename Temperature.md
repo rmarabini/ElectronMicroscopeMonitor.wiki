@@ -47,6 +47,18 @@ Each time you connect a sensor a file should appear at /sys/bus/w1/devices, open
 
 Script that access the sensors: [env_log_influxdb.py](https://github.com/rmarabini/ElectronMicroscopeMonitor/blob/master/rpiWebServer/env_log_influxdb.py)
 
+## basic test
+ * start grafana in local machine https://localhost:3000/login
+ * Connect to carson 
+ * cd /home/pi/temp_sensor/rpiWebServer
+ * check file sensitive_data.py and constants.py
+   * in particular HOST and dictSensors, MIC, RASPB
+ * Check device exists: ls /sys/bus/w1/devices/28*
+ * If it works grafana will show new temp data if it does not
+   * stop crontab -> crontab -e
+   * Run local script and debug: python  tempEachSec.py
+
+
 ## References
 
 * http://www.reuk.co.uk/wordpress/raspberry-pi/ds18b20-temperature-sensor-with-raspberry-pi/
