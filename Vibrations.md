@@ -46,4 +46,5 @@ cd temp_sensor/rpiWebServer/adxl355-pi
 
 Single measurement: demo-connection.py
 
-Loop: demo-connection_loop.py
+Loop (each second): demo-connection_loop.py
+Loop at a certain rate: record.py
