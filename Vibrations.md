@@ -39,3 +39,11 @@ teste on line http://onlinetonegenerator.com/
 * record data for a minute with frec= 50
 * perform 1D  fourier transform
 * see plot
+
+
+## Quick Test
+cd temp_sensor/rpiWebServer/adxl355-pi
+
+Single measurement: demo-connection.py
+
+Loop: demo-connection_loop.py
